@@ -20,19 +20,17 @@ int calcfunc(double& u, double& a, double& v, double& t, double& s)
 {
 	if (a != -3.142 && t != -3.142) {
 		sfromat(u, t, a, s);
-		std::cout << "SAT called" << '\n';
 		return 0;
 	}
 	
 	if (v != -3.142 && t != -3.142) {
 		sfromvt(u, v, t, s);
-		std::cout << "SVT called" << '\n';
 		return 0;
 	}
 
 	if (v != -3.142 && a != -3.142) {
 		sfromva(u, v, a, s);
-		std::cout << "SVA called" << '\n';
+		return 0;
 	}
 	return 0;
 }
@@ -61,7 +59,7 @@ int main()
 	std::cin >> t;
 
 	calcfunc(v, u, s, a, t);
-	std::cout << "Velocity is: " << v << '\n';
+	std::cout << "Displacement is: " << v << '\n';
 
 	return 0;
 }
